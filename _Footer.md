@@ -4,9 +4,10 @@
 
 
 ## Requirements
-`Docker`
-
-`Docker Compose`
+`
+Docker
+Docker Compose
+`
 
 ## Project Setup
 Clone the repository into your local machine: https://github.com/sapo/jobs/tree/python-with-django
