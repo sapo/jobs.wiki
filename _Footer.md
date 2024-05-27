@@ -1,13 +1,13 @@
 # Sapo Interview Projects
 ## Python and Django
 
+Simple Django Login and Registration - an example of Django project with basic user functionality.
 
 
 ## Requirements
-`
-Docker
-Docker Compose
-`
+`Docker`
+
+`Docker Compose`
 
 ## Project Setup
 Clone the repository into your local machine: https://github.com/sapo/jobs/tree/python-with-django
